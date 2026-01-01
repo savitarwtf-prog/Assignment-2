@@ -1,31 +1,13 @@
-package org.example.entities;
-
+package org.example;
+import org.example.entities.Player;
 public class Compare {
-
-    public static void Compare(Player player1,Player player2){
-        if(player1.getAge()>player2.getAge()){
-                System.out.println(player1.getName() + " is older than " + player2.getName());
-        }else if(player2.getAge()>player1.getAge()){
-            System.out.println(player2.getName() + " is older than " + player1.getName());
-        }else{
-            System.out.println(" player1 and player2 are the same age. " );
-        }
-    }
-    public static void CompareThreePlayers(Player player1,Player player2,Player player3) {
-        if (player1.getAge() > player3.getAge()) {
-            System.out.println(player1.getName() + " is older than " + player3.getName());
-        } else if (player3.getAge() > player1.getAge()) {
-            System.out.println(player3.getName() + " is older than " + player1.getName());
+    public static void compareTwo(Player p1, Player p2) {
+        if (p1.getAge() > p2.getAge()) {
+            System.out.println(p1.getName() + " is older than " + p2.getName());
+        } else if (p2.getAge() > p1.getAge()) {
+            System.out.println(p2.getName() + " is older than " + p1.getName());
         } else {
-            System.out.println(" player1 and player3 are the same age.");
-        }
-
-        if (player2.getAge() > player3.getAge()) {
-            System.out.println(player2.getName() + " is older than " + player3.getName());
-        } else if (player3.getAge() > player2.getAge()) {
-            System.out.println(player3.getName() + " is older than " + player2.getName());
-        } else {
-            System.out.println(" player1 and player3 are the same age.");
+            System.out.println("They are the same age");
         }
     }
 }
